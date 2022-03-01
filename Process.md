@@ -10,11 +10,11 @@ After a while I noticed that I struggled a lot with making the structure of the 
 <img src="https://github.com/samclarkb/Food-app/blob/main/static/images/wireframe2.png" width="750">
 
 ### Week 3:
-This week I was focussed on turning one Javascript file (sript.js) into modules. The goal of working with modules is a better overview and a more readable code. Now, I've devided one big javascript file into separate Javascript files. Every  separate Javascript file has a specific purpose. For instance I've made a Javascript file named *fetch.js*, this file only contains a script that causes the fetch.
+This week I was focussed on turning one Javascript file (sript.js) into modules. The goal of working with modules is a better overview and a more readable code. Now, I've devided one big javascript file into separate Javascript files. Every  separate Javascript file has a specific purpose. For instance, the Javascript file named *fetch.js* only contains a script that causes the fetch.
 
+Structure of the modules:
 
-
-`<script type="module" src="./static/scripts/app.js"></script>`
+<img src="https://github.com/samclarkb/Food-app/blob/main/static/images/modules.png" width="150">
 
 
 
