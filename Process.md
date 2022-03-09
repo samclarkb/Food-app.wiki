@@ -20,3 +20,8 @@ Structure of the modules:
 
 ### Week 4:
 
+In the final week I made the third, and final, version of the activity diagram: 
+
+<img src="https://github.com/samclarkb/Food-app/blob/main/static/images/activityDiagram.png" width="750">
+
+
