@@ -16,6 +16,19 @@ Structure of the modules:
 
 <img src="https://github.com/samclarkb/Food-app/blob/main/static/images/modules.png" width="150">
 
+I had a pretty big struggle with the application this week. Every time when the app Scanned a barcode the scan button would disappear. After a whole day of struggling I came to the following solution:
+
+```JS 
+let barcodeScanned = false
+
+if (!barcodeScanned) {
+	document
+		.querySelector('main>div:nth-of-type(2)>div:nth-of-type(4)')
+		.remove()
+	barcodeScanned = true
+}
+```
+
 
 
 ### Week 4:
@@ -23,5 +36,7 @@ Structure of the modules:
 In the final week I made the third, and final, version of the activity diagram: 
 
 <img src="https://github.com/samclarkb/Food-app/blob/main/static/images/activityDiagram.png" width="750">
+
+On the last day I was busy with refactoring my code. I had put all the Html elements with div's, so i had to clean my code. The code was divided in three divs: title, camera + button section and the results page. Because of the title and the subtitle I replaced the first div with a header tag. I replaced the second div for a section and the third div for an article. While replacing the div's for semantic HTML elements, the app broke. When the app scanned a product the results weren't shown to the user. Fortunately, after a while I found the solution.
 
 
